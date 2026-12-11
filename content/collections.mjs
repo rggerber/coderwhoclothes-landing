@@ -189,3 +189,123 @@ for (const [slug, title, month, collectionId, count, visuals] of [
     collages.push({ slug: `part-${page}`, section: 'edits', group: slug, status: 'published', title: `${title} · ${page}`, searchTitle: `${title} — Part ${i + 1} of ${visuals.length}`, description: products.join(', ') + '.', image, width: 1000, height: 1500, alt: `${title}, part ${i + 1}: ${products.join(', ')}.`, products });
   });
 }
+
+// December 7 review-only content.
+export const draftEditCategories = [{"slug": "jewelry", "title": "Jewelry", "description": "Sculptural jewelry and expressive finishing details.", "color": "#e7e2d6"}, {"slug": "loungewear", "title": "Loungewear", "description": "Soft fabrics and considered matching sets.", "color": "#e8dfe3"}];
+export const draftEditTopics = [{"slug": "sculptural-jewelry", "category": "jewelry", "title": "Sculptural jewelry, soft color", "description": "Choose one substantial shape to anchor a simple neckline. Compare a silver choker with a softer stone necklace, or use a sculptural cuff against a plain sleeve. These are separate accent options.", "color": "#e7e2d6", "shopUrl": "https://shopmy.us/shop/collections/7238724", "shopLabel": "Shop the edit"}, {"slug": "small-bags-texture", "category": "statement-bags-clutches", "title": "Small bags, tactile details", "description": "Try espresso satin with cream tailoring, a pear wristlet against chocolate, or a wooden clutch with a simple black dress. The soft taupe origami shape gives a more relaxed daytime direction.", "color": "#e7e2d6", "shopUrl": "https://shopmy.us/shop/collections/8326267", "shopLabel": "Shop the edit"}, {"slug": "soft-pajama-pairs", "category": "loungewear", "title": "Soft pajama pairs", "description": "Two matching tank-and-short directions for evenings at home. Keep heather grey together for a quiet set, or pair the pink ribbed tank with its matching shortie. Compare texture and silhouette before choosing.", "color": "#e7e2d6", "shopUrl": "https://shopmy.us/shop/collections/3812410", "shopLabel": "Shop the edit"}];
+collages.push(...[
+  {
+    "slug": "december-cultured-eclectic",
+    "section": "aesthetics",
+    "group": "cultured-eclectic",
+    "title": "Soft neutrals, green accent",
+    "searchTitle": "Taupe Knit & Grey Corduroy Outfit with a Green Bandana Scarf",
+    "description": "Let the roomy grey trousers balance a bare-shouldered taupe knit. A soft origami bag repeats the relaxed shape, while the green bandana adds a deliberate color accent.",
+    "alt": "Taupe off-shoulder knit, grey corduroy trousers, taupe origami bag and green merino bandana in a four-product grid.",
+    "image": "CWC-2026-12-07-cultured-eclectic.png",
+    "width": 1000,
+    "height": 1500,
+    "products": [
+      "Taupe Merino Wool Off-Shoulder Sweater",
+      "Gray Corduroy Baggy Trousers",
+      "Taupe Origami Bag",
+      "Green Merino Wool Bandana Scarf"
+    ],
+    "status": "draft"
+  },
+  {
+    "slug": "december-sculpted-contrast",
+    "section": "aesthetics",
+    "group": "sculpted-contrast",
+    "title": "Gathered tops, wide-leg linen",
+    "searchTitle": "Gathered Tops & Wide-Leg Linen Pants | Sculpted Contrast Outfit Ideas",
+    "description": "Try the mahogany gathered top with natural-beige linen trousers, or the white tie-back shirt with white oversized pants. The gathered waist and wide leg create two different ways to play with proportion.",
+    "alt": "Mahogany gathered top, natural-beige linen trousers, white tie-back shirt and white oversized linen pants in a four-product grid.",
+    "image": "CWC-2026-12-07-sculpted-contrast.png",
+    "width": 1000,
+    "height": 1500,
+    "products": [
+      "Linh Gathered Top in Mahogany",
+      "Raya Linen Pant in Natural Beige",
+      "Noelia Tie Back Shirt in White",
+      "Oriana Linen Pants in White"
+    ],
+    "status": "draft"
+  },
+  {
+    "slug": "december-controlled-sensuality",
+    "section": "aesthetics",
+    "group": "controlled-sensuality",
+    "title": "Satin & sheer summer layers",
+    "searchTitle": "Satin Blouse & Sheer Tops with Tailored Shorts | Evening Outfit Ideas",
+    "description": "Use beige tailored shorts as a quiet base for three neckline directions. Choose the pearl asymmetric blouse for sheen, black Jasmine for sheer contrast, or lemon Ember for a softer accent.",
+    "alt": "Pearl satin asymmetric blouse, beige tailored shorts, black sheer Jasmine top and lemon Ember top in a four-product grid.",
+    "image": "CWC-2026-12-07-controlled-sensuality.png",
+    "width": 1000,
+    "height": 1500,
+    "products": [
+      "Amia Satin Blouse in Pearl",
+      "Andreia Short in Beige",
+      "Jasmine Top in Black",
+      "Ember Top in Lemon"
+    ],
+    "status": "draft"
+  },
+  {
+    "slug": "december-sculptural-jewelry",
+    "section": "edits",
+    "group": "sculptural-jewelry",
+    "title": "Sculptural jewelry, soft color",
+    "searchTitle": "Sculptural Jewelry Ideas | Silver Choker, Resin Cuffs & Peridot Necklace",
+    "description": "Choose one substantial shape to anchor a simple neckline. Compare a silver choker with a softer stone necklace, or use a sculptural cuff against a plain sleeve. These are separate accent options.",
+    "alt": "Silver Koru choker, orange Callie bangle, alabaster Halo cuff and pale Pebble Peridot necklace in a four-product grid.",
+    "image": "CWC-2026-12-07-sculptural-jewelry.png",
+    "width": 1000,
+    "height": 1500,
+    "products": [
+      "Déhanche Koru Choker in Silver",
+      "Eddie Borgo Callie Bangle",
+      "Lizzie Fortunato Halo Cuff",
+      "Chan Luu Pebble Peridot Necklace"
+    ],
+    "status": "draft"
+  },
+  {
+    "slug": "december-small-bags-texture",
+    "section": "edits",
+    "group": "small-bags-texture",
+    "title": "Small bags, tactile details",
+    "searchTitle": "Small Statement Bags | Satin, Wood & Folded Fabric Details",
+    "description": "Try espresso satin with cream tailoring, a pear wristlet against chocolate, or a wooden clutch with a simple black dress. The soft taupe origami shape gives a more relaxed daytime direction.",
+    "alt": "Espresso satin mini bag, pear satin wristlet, dark wood clutch with red tassel and taupe folded-fabric bag in a four-product grid.",
+    "image": "CWC-2026-12-07-small-bags-texture.png",
+    "width": 1000,
+    "height": 1500,
+    "products": [
+      "Reformation Skye Mini Bag",
+      "Reformation Solene Wristlet",
+      "Marlies Clutch",
+      "Casey Casey Taupe Origami Bag"
+    ],
+    "status": "draft"
+  },
+  {
+    "slug": "december-soft-pajama-pairs",
+    "section": "edits",
+    "group": "soft-pajama-pairs",
+    "title": "Soft pajama pairs",
+    "searchTitle": "Soft Pajama Sets | Heather Grey & Pink Ribbed Tank-and-Short Pairings",
+    "description": "Two matching tank-and-short directions for evenings at home. Keep heather grey together for a quiet set, or pair the pink ribbed tank with its matching shortie. Compare texture and silhouette before choosing.",
+    "alt": "Heather-grey Whipped cami and mini short beside a light-pink Catalina rib tank and matching shortie in a four-product grid.",
+    "image": "CWC-2026-12-07-soft-pajama-pairs.png",
+    "width": 1000,
+    "height": 1500,
+    "products": [
+      "Negative Whipped Cami in Heather Grey",
+      "Negative Whipped Mini Short in Heather Grey",
+      "Roller Rabbit Catalina Rib Astor Tank",
+      "Roller Rabbit Catalina Rib Sullivan Shortie"
+    ],
+    "status": "draft"
+  }
+]);
