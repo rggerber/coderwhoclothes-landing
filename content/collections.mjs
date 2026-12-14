@@ -189,3 +189,123 @@ for (const [slug, title, month, collectionId, count, visuals] of [
     collages.push({ slug: `part-${page}`, section: 'edits', group: slug, status: 'published', title: `${title} · ${page}`, searchTitle: `${title} — Part ${i + 1} of ${visuals.length}`, description: products.join(', ') + '.', image, width: 1000, height: 1500, alt: `${title}, part ${i + 1}: ${products.join(', ')}.`, products });
   });
 }
+
+// December 14 review-only content.
+export const draftEditCategories = [{"slug": "jewelry", "title": "Jewelry", "description": "Sculptural jewelry and expressive finishing details.", "color": "#e7e2d6"}, {"slug": "footwear", "title": "Footwear", "description": "Distinctive sneakers and considered everyday shoe details.", "color": "#e8dfe3"}];
+export const draftEditTopics = [{"slug": "white-sneaker-details", "category": "footwear", "title": "White sneakers, distinctive details", "description": "Compare four ways to make a white sneaker feel personal. A ballet-inspired shape suits a midi skirt, crochet adds texture to linen, and retro runners ground a wider trouser.", "color": "#e7e2d6", "shopUrl": "https://shopmy.us/shop/collections/4799770", "shopLabel": "Shop the edit"}, {"slug": "gold-ring-stack", "category": "jewelry", "title": "Gold rings, enamel & texture", "description": "Start with one substantial gold ring, then balance it with a slim band. Black enamel introduces contrast while the slim Charlotte set adds a finer, sparkling line.", "color": "#e7e2d6", "shopUrl": "https://shopmy.us/shop/collections/3821948", "shopLabel": "Shop the edit"}, {"slug": "black-cream-jackets", "category": "fall-fashion", "title": "Black & cream jacket shapes", "description": "Compare the long line of a black trench with cropped tailoring and a belted jacket. The off-white Ezrah offers a softer contrast over dark trousers. Choose shape according to the proportions underneath.", "color": "#e7e2d6", "shopUrl": "https://shopmy.us/shop/collections/9372070", "shopLabel": "Shop the edit"}];
+collages.push(...[
+  {
+    "slug": "december-refined-ease",
+    "section": "aesthetics",
+    "group": "refined-ease",
+    "title": "Sand, ivory & mushroom",
+    "searchTitle": "Sand Knit & Off-White Bermuda Shorts | Refined Neutral Outfit Ideas",
+    "description": "Pair the sand draped knit with off-white Bermuda shorts and a mushroom drawstring bag. The liqueur ballerina top gives the same base a closer, softly shaped neckline.",
+    "alt": "Sand draped knit sweater, off-white Bermuda shorts, mushroom drawstring bag and liqueur ballerina top in a four-product grid.",
+    "image": "CWC-2026-12-14-refined-ease.png",
+    "width": 1000,
+    "height": 1500,
+    "products": [
+      "Draped Knit Sweater in Sand",
+      "Bermuda Short in Off White",
+      "Fin Drawstring Bag in Mushroom",
+      "St. Agni Ballerina Top in Liqueur"
+    ],
+    "status": "draft"
+  },
+  {
+    "slug": "december-structured-intelligence",
+    "section": "aesthetics",
+    "group": "structured-intelligence",
+    "title": "Navy tailoring, white wrap shirt",
+    "searchTitle": "Navy Collarless Blazer & Black Trousers | White Wrap Shirt Styling",
+    "description": "Use a white wrap shirt to introduce a shaped waist beneath a navy collarless blazer. Black belted trousers keep the line clean. The nubuck belt is a separate waist-detail option for the shirt.",
+    "alt": "Navy collarless blazer, black belted trousers, white wrap shirt and nubuck belt in a four-product grid.",
+    "image": "CWC-2026-12-14-structured-intelligence.png",
+    "width": 1000,
+    "height": 1500,
+    "products": [
+      "Chesnay Collarless Blazer in Navy",
+      "Helmut Lang Belted Trouser in Black",
+      "Jaeda Shirt in White",
+      "MYRA Nubuck Belt"
+    ],
+    "status": "draft"
+  },
+  {
+    "slug": "december-relaxed-layering",
+    "section": "aesthetics",
+    "group": "relaxed-layering",
+    "title": "Earth tones, easy proportions",
+    "searchTitle": "Earth-Tone Casual Outfits | Denim Skirt, Track Pants & Soft Ribbed Tops",
+    "description": "Try the dune-grass halter with the storm-wash skirt, or a cactus rib tee with bark track pants. Relaxed volume and quiet earthy color give the two pairings a shared point of view.",
+    "alt": "Dune-grass halter top, storm-wash low-rise skirt, bark track pants and cactus rib tee in a four-product grid.",
+    "image": "CWC-2026-12-14-relaxed-layering.png",
+    "width": 1000,
+    "height": 1500,
+    "products": [
+      "Kotn Layali Halter Top in Dune Grass",
+      "Kotn Lina Skirt in Storm Wash",
+      "Kotn Nady Track Pant in Bark",
+      "OZMA Rib Tee in Cactus"
+    ],
+    "status": "draft"
+  },
+  {
+    "slug": "december-white-sneaker-details",
+    "section": "edits",
+    "group": "white-sneaker-details",
+    "title": "White sneakers, distinctive details",
+    "searchTitle": "Distinctive White Sneakers | Ballet Shapes, Crochet & Retro Runners",
+    "description": "Compare four ways to make a white sneaker feel personal. A ballet-inspired shape suits a midi skirt, crochet adds texture to linen, and retro runners ground a wider trouser.",
+    "alt": "Four white and cream sneaker options with ballet-inspired, low-profile, crochet and technical running details.",
+    "image": "CWC-2026-12-14-white-sneaker-details.png",
+    "width": 1000,
+    "height": 1500,
+    "products": [
+      "Tory Burch Hank Ballet Sneaker",
+      "Adidas Wales Bonner Karintha OG",
+      "ALOHAS Tb.490 Crochet Cream",
+      "ASICS Gel-K1011 in White & Cream"
+    ],
+    "status": "draft"
+  },
+  {
+    "slug": "december-gold-ring-stack",
+    "section": "edits",
+    "group": "gold-ring-stack",
+    "title": "Gold rings, enamel & texture",
+    "searchTitle": "Gold Ring Stack Ideas | Black Enamel, Ribbed Bands & Sparkle",
+    "description": "Start with one substantial gold ring, then balance it with a slim band. Black enamel introduces contrast while the slim Charlotte set adds a finer, sparkling line.",
+    "alt": "Gold Gina ring, black enamel Charlotte stacker, slim Charlotte stacker set and bold ribbed Charlotte ring in a four-product grid.",
+    "image": "CWC-2026-12-14-gold-ring-stack.png",
+    "width": 1000,
+    "height": 1500,
+    "products": [
+      "Sézane Gina Ring in Gold",
+      "Mejuri Enamel Charlotte Stacker",
+      "Mejuri Slim Charlotte Stacker Set",
+      "Mejuri Charlotte Bold Ring"
+    ],
+    "status": "draft"
+  },
+  {
+    "slug": "december-black-cream-jackets",
+    "section": "edits",
+    "group": "black-cream-jackets",
+    "title": "Black & cream jacket shapes",
+    "searchTitle": "Black & Cream Jackets | Trench, Tailored & Belted Outerwear Ideas",
+    "description": "Compare the long line of a black trench with cropped tailoring and a belted jacket. The off-white Ezrah offers a softer contrast over dark trousers. Choose shape according to the proportions underneath.",
+    "alt": "Black Lumi trench, black Bodie jacket, black belted Luz jacket and off-white Ezrah jacket in a four-product grid.",
+    "image": "CWC-2026-12-14-black-cream-jackets.png",
+    "width": 1000,
+    "height": 1500,
+    "products": [
+      "EAVES Lumi Trench Coat in Black",
+      "Veronica Beard Bodie Jacket in Black",
+      "Lovers and Friends Luz Jacket in Black",
+      "SNDYS Ezrah Jacket in Off White"
+    ],
+    "status": "draft"
+  }
+]);
