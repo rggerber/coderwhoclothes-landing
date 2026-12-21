@@ -189,3 +189,123 @@ for (const [slug, title, month, collectionId, count, visuals] of [
     collages.push({ slug: `part-${page}`, section: 'edits', group: slug, status: 'published', title: `${title} · ${page}`, searchTitle: `${title} — Part ${i + 1} of ${visuals.length}`, description: products.join(', ') + '.', image, width: 1000, height: 1500, alt: `${title}, part ${i + 1}: ${products.join(', ')}.`, products });
   });
 }
+
+// December 21 review-only content.
+export const draftEditCategories = [{"slug": "denim", "title": "Denim", "description": "Jeans by cut, wash and proportion.", "color": "#e7e2d6"}, {"slug": "accessories", "title": "Accessories", "description": "Considered details for finishing an outfit.", "color": "#e8dfe3"}];
+export const draftEditTopics = [{"slug": "denim-leg-shapes", "category": "denim", "title": "Four denim leg shapes", "description": "Compare the Valentina mini boot with the 33-inch Annina straight leg and two looser denim options. Check the listed inseam against the shoes you wear most before choosing a hem.", "color": "#e7e2d6", "shopUrl": "https://shopmy.us/shop/collections/4053632", "shopLabel": "Shop the edit"}, {"slug": "retro-sunglasses", "category": "accessories", "title": "Retro sunglass shapes", "description": "Try warm tortoiseshell with a cream knit, or dark frames with a clean jacket collar. The slim Le Specs oval gives a lighter finish alongside the larger frames.", "color": "#e7e2d6", "shopUrl": "https://shopmy.us/shop/collections/6908769", "shopLabel": "Shop the edit"}, {"slug": "secondhand-work-bags", "category": "statement-bags-clutches", "title": "Secondhand designer work bags", "description": "Compare the softer shapes of three woven Bottega bags with the structured navy Loewe Amazona. Check the opening and interior measurements against your laptop or notebook before choosing a work bag.", "color": "#e7e2d6", "shopUrl": "https://shopmy.us/shop/collections/9924674", "shopLabel": "Shop the edit"}];
+collages.push(...[
+  {
+    "slug": "december-21-controlled-wild",
+    "section": "aesthetics",
+    "group": "controlled-wild",
+    "title": "Ivory fringe & zebra",
+    "searchTitle": "Ivory Fringe Skirt Outfit | Tailored Jacket, Black Top & Zebra Pouch",
+    "description": "Let the ivory fringe move beneath a fitted jacket. A black top anchors the look, and a small zebra pouch repeats the black and ivory without competing with the skirt.",
+    "alt": "Ivory St. Agni fringe piece, Carelli Zelda jacket, black Laila top and small zebra pouch in a four-photo collage.",
+    "image": "CWC-2026-12-21-controlled-wild.png",
+    "width": 1000,
+    "height": 1500,
+    "products": [
+      "St. Agni Fringe Belt Skirt in Tofu",
+      "Carelli Zelda Tailored Jacket",
+      "SER.O.YA Laila Top in Black",
+      "Le Nodo Small Zebra Pouch"
+    ],
+    "status": "draft"
+  },
+  {
+    "slug": "december-21-sculpted-minimalism",
+    "section": "aesthetics",
+    "group": "sculpted-minimalism",
+    "title": "Organza & sculpted tailoring",
+    "searchTitle": "Cream Organza Outfit Ideas | Brown Wide Leg Trousers & Sculpted Layers",
+    "description": "Pair the translucent cream top with brown box pleat trousers. Try a silk cape to keep the silhouette fluid, or a taupe hourglass jacket to define the waist.",
+    "alt": "Cream Cezanne organza top, brown Flora trousers, Arakii silk cape and taupe Aya jacket in a four-photo collage.",
+    "image": "CWC-2026-12-21-sculpted-minimalism.png",
+    "width": 1000,
+    "height": 1500,
+    "products": [
+      "Bianca Spender Cream Organza Cezanne Top",
+      "Manière De Voir Flora Trouser in Brown",
+      "Arakii Flowy Silk Cape",
+      "Manière De Voir Aya Jacket in Taupe"
+    ],
+    "status": "draft"
+  },
+  {
+    "slug": "december-21-tempered-romance",
+    "section": "aesthetics",
+    "group": "tempered-romance",
+    "title": "Sunflower denim & soft layers",
+    "searchTitle": "Floral Denim Skirt Outfit | Mocha Turtleneck & Charcoal Bomber",
+    "description": "Layer the mocha turtleneck under a charcoal bomber with the sunflower denim skirt. Try the beige Enredadera shirt in place of the knit when you want a lighter layer near the face.",
+    "alt": "Sunflower denim ankle skirt, mocha Frida turtleneck, beige Enredadera shirt and charcoal Capsule Bomber in a four-photo collage.",
+    "image": "CWC-2026-12-21-tempered-romance.png",
+    "width": 1000,
+    "height": 1500,
+    "products": [
+      "ELLISS Sunflower Denim Ankle Skirt",
+      "The Five Frida Turtleneck in Mocca",
+      "1999 Estudio Camisa Enredadera in Beige",
+      "Scarlet & Sam Capsule Bomber in Charcoal"
+    ],
+    "status": "draft"
+  },
+  {
+    "slug": "december-21-denim-leg-shapes",
+    "section": "edits",
+    "group": "denim-leg-shapes",
+    "title": "Four denim leg shapes",
+    "searchTitle": "Jeans for Tall Women | Mini Boot, Straight Leg & Baggy Denim",
+    "description": "Compare the Valentina mini boot with the 33-inch Annina straight leg and two looser denim options. Check the listed inseam against the shoes you wear most before choosing a hem.",
+    "alt": "Four denim photos showing the Valentina mini boot, Annina straight leg, Cindy jeans and Paloma baggy jeans in distinct washes.",
+    "image": "CWC-2026-12-21-denim-leg-shapes.png",
+    "width": 1000,
+    "height": 1500,
+    "products": [
+      "Favorite Daughter Valentina Mini Boot in Woodside",
+      "Citizens of Humanity Annina Straight Leg 33 in Tularosa",
+      "Cotton Citizen Cindy Jeans in Grand",
+      "Citizens of Humanity Paloma in Beverly Brook"
+    ],
+    "status": "draft"
+  },
+  {
+    "slug": "december-21-retro-sunglasses",
+    "section": "edits",
+    "group": "retro-sunglasses",
+    "title": "Retro sunglass shapes",
+    "searchTitle": "Retro Sunglasses Ideas | Tortoiseshell, Black Frames & Slim Ovals",
+    "description": "Try warm tortoiseshell with a cream knit, or dark frames with a clean jacket collar. The slim Le Specs oval gives a lighter finish alongside the larger frames.",
+    "alt": "Four sunglasses photos showing Vehla Gia, Vehla June, Bug Sunglasses and Le Specs Outta Love tortoiseshell ovals.",
+    "image": "CWC-2026-12-21-retro-sunglasses.png",
+    "width": 1000,
+    "height": 1500,
+    "products": [
+      "Vehla Gia in Choc Tort / Choc",
+      "Vehla June in Black / Choc",
+      "Bug Sunglasses",
+      "Le Specs Outta Love in Tort / Green Mono"
+    ],
+    "status": "draft"
+  },
+  {
+    "slug": "december-21-secondhand-work-bags",
+    "section": "edits",
+    "group": "secondhand-work-bags",
+    "title": "Secondhand designer work bags",
+    "searchTitle": "Secondhand Designer Work Bags | Bottega Intrecciato & Loewe Amazona",
+    "description": "Compare the softer shapes of three woven Bottega bags with the structured navy Loewe Amazona. Check the opening and interior measurements against your laptop or notebook before choosing a work bag.",
+    "alt": "Four resale bag photos showing the Bottega Intrecciato Tote, Cesta Medium and Arco 33 alongside a navy Loewe Amazona 44.",
+    "image": "CWC-2026-12-21-secondhand-work-bags.png",
+    "width": 1000,
+    "height": 1500,
+    "products": [
+      "Bottega Veneta Intrecciato Tote",
+      "Bottega Veneta Intrecciato Cesta Medium",
+      "Bottega Veneta Intrecciato Arco 33",
+      "Loewe Amazona 44 in Navy"
+    ],
+    "status": "draft"
+  }
+]);
